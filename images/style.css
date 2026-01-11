@@ -1,0 +1,133 @@
+/* Основные стили страницы */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* Стили шапки (header) и подвала (footer) */
+header, footer {
+    background: #222;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Стили навигационного меню */
+.menu a {
+    color: #ddd;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 5px 10px;
+}
+
+/* Эффект при наведении на пункт меню */
+.menu a:hover {
+    background: #555;
+}
+
+/* Активный пункт меню */
+.selected_menu {
+    background: #fff;
+    color: #000 !important;
+    font-weight: bold;
+}
+
+/* Контейнер основного контента */
+.container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+}
+
+/* Стили для списков */
+ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+/* Подвал фиксирован внизу */
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Галерея на главной странице (index.php) */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    margin-top: 10px;
+}
+
+.gallery-photo {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+/* Меняющаяся фотография дня */
+.featured-photo {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Таблица с номерами (rooms.php) */
+.rooms-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.rooms-table th, .rooms-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+.rooms-table th {
+    background: #eee;
+}
+
+/* Секция отзывов (reviews.php) */
+.reviews {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.review {
+    display: flex;
+    gap: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    background: #fafafa;
+}
+
+.review-photo {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.review-text {
+    flex: 1;
+}
+
+/* Золотые звезды для рейтинга */
+.gold-star {
+    color: gold;
+    font-size: 16px;
+}
